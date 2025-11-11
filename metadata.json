@@ -1,0 +1,5 @@
+{
+  "name": "Gemini eSIM Advisor",
+  "description": "An AI-powered application that recommends the best eSIM plan for seafarers based on their port, country, stay duration, and data usage.",
+  "requestFramePermissions": []
+}
